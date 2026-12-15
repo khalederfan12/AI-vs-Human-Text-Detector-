@@ -1,5 +1,10 @@
 # M2 — RNN (from scratch) — hand-off
 
+> ⚠️ **Large file on Google Drive:** `rnn_preprocessed_best.pt` (34 MB) is too large for the GitHub web upload.
+> Download it from: https://drive.google.com/file/d/1OszwerjkUCol4aJUz_ei7s3lduo4Ug47/view?usp=sharing
+> and place it in `outputs/best/` (next to `rnn_preprocessed_best.pt`'s vocab `rnn_vocab_preprocessed.json`).
+>
+> 
 ## Contents
 | Path | What |
 |---|---|
