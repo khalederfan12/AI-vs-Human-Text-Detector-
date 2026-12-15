@@ -1,6 +1,16 @@
 # M2 — RNN (from scratch) — hand-off
 
-> ⚠️ **Large file on Google Drive:** `rnn_preprocessed_best.pt` (34 MB) is too large for the GitHub web upload.
+
+## 🚀 Start here (for teammates)
+
+### What you need from `m2_rnn/`
+| Who | Needs | Why |
+|---|---|---|
+| **M6** (evaluation) | `rnn_lib.py`, `outputs/best/`, `outputs/results/`, `outputs/figures/` | Load the best checkpoints, evaluate on the **test set**, build curves / comparison tables |
+| **M7** (app + report) | `rnn_lib.py`, `outputs/best/`, `outputs/figures/` | Load the model in the Streamlit app, figures for the report |
+
+
+> ⚠️ **Large file on Google Drive:**("Preprocessed checkpoint file") `rnn_preprocessed_best.pt` (34 MB) is too large for the GitHub web upload.
 > Download it from: https://drive.google.com/file/d/1OszwerjkUCol4aJUz_ei7s3lduo4Ug47/view?usp=sharing
 > and place it in `outputs/best/` (next to `rnn_preprocessed_best.pt`'s vocab `rnn_vocab_preprocessed.json`).
 >
