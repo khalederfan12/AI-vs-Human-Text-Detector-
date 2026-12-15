@@ -1,0 +1,3 @@
+run_id,variant,group,lr,dropout,hidden_size,epochs_run,best_epoch,best_val_acc,best_val_loss,final_train_acc,total_train_time_s,n_params
+rnn_raw_lr0.001_dp0.3_h128,raw,lr_x_dropout,0.001,0.3,128,8,8,0.9475973487986744,0.2033064028598497,0.946967225270651,987.0256454944612,3881217
+rnn_preprocessed_lr0.003_dp0.3_h128,preprocessed,lr_x_dropout,0.003,0.3,128,8,7,0.9161143330571664,0.3031252165322671,0.9454248850659944,657.0196435451508,8469505
