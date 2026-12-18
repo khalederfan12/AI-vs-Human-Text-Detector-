@@ -1,0 +1,9 @@
+# M7 inference/application runtime; merge M1–M6 training dependencies separately.
+torch>=2.5,<3
+transformers>=4.48,<5
+streamlit>=1.41,<2
+pandas>=2.2,<3
+nltk>=3.9,<4
+sentencepiece>=0.2,<1
+jupyter>=1.1,<2
+matplotlib>=3.8,<4
