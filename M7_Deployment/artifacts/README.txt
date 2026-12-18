@@ -1,0 +1,1 @@
+Use setup_artifacts.py, setup_bert.py and setup_roberta.py to stage the eight verified trained model variants and tokenizers. Weights are deliberately excluded from Git and the deployment ZIP. See README.md.

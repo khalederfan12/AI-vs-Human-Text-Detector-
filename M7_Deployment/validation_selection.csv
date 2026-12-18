@@ -1,0 +1,9 @@
+model,variant,selection_metric,validation_score,selected_epoch,experiment
+RNN,raw,accuracy,0.9475973487986744,8,rnn_raw_lr0.001_dp0.3_h128
+RNN,preprocessed,accuracy,0.9161143330571664,7,rnn_preprocessed_lr0.003_dp0.3_h128
+LSTM,raw,F1,0.9381158849034292,5,baseline
+LSTM,preprocessed,F1,0.943147815679234,11,baseline
+BERT,raw,accuracy,0.9910936205468103,2,bert_raw_finetune
+BERT,preprocessed,accuracy,0.9691383595691798,2,bert_preprocessed_finetune
+RoBERTa,raw,accuracy,0.9964788732394366,1,roberta_raw_finetune
+RoBERTa,preprocessed,accuracy,0.9765948632974316,2,roberta_preprocessed_finetune

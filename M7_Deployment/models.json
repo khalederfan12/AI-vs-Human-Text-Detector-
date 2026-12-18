@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "rnn_raw",
+      "architecture": "RNN",
+      "variant": "raw",
+      "enabled": true,
+      "format": "m2_rnn",
+      "checkpoint": "artifacts/rnn_raw_best.pt",
+      "expected_max_length": 256,
+      "threshold": 0.5,
+      "vocabulary": "artifacts/rnn_vocab_raw.json"
+    },
+    {
+      "id": "rnn_preprocessed",
+      "architecture": "RNN",
+      "variant": "preprocessed",
+      "enabled": true,
+      "format": "m2_rnn",
+      "checkpoint": "artifacts/rnn_preprocessed_best.pt",
+      "expected_max_length": 200,
+      "threshold": 0.5,
+      "vocabulary": "artifacts/rnn_vocab_preprocessed.json"
+    },
+    {
+      "id": "lstm_raw",
+      "architecture": "LSTM",
+      "variant": "raw",
+      "enabled": true,
+      "format": "m3_lstm",
+      "checkpoint": "artifacts/lstm_raw_best.pt",
+      "expected_max_length": 256,
+      "threshold": 0.5
+    },
+    {
+      "id": "lstm_preprocessed",
+      "architecture": "LSTM",
+      "variant": "preprocessed",
+      "enabled": true,
+      "format": "m3_lstm",
+      "checkpoint": "artifacts/lstm_preprocessed_best.pt",
+      "expected_max_length": 256,
+      "threshold": 0.5
+    },
+    {
+      "id": "bert_raw",
+      "architecture": "BERT",
+      "variant": "raw",
+      "enabled": true,
+      "format": "m4_bert_delta",
+      "checkpoint": "artifacts/m4_bert/best/bert_raw.pt",
+      "base_encoder": "artifacts/m4_bert/base_encoder",
+      "tokenizer_path": "artifacts/m4_bert/tokenizer",
+      "max_length": 128,
+      "threshold": 0.5,
+      "run_id": "bert_raw_finetune"
+    },
+    {
+      "id": "bert_preprocessed",
+      "architecture": "BERT",
+      "variant": "preprocessed",
+      "enabled": true,
+      "format": "m4_bert_delta",
+      "checkpoint": "artifacts/m4_bert/best/bert_preprocessed.pt",
+      "base_encoder": "artifacts/m4_bert/base_encoder",
+      "tokenizer_path": "artifacts/m4_bert/tokenizer",
+      "max_length": 128,
+      "threshold": 0.5,
+      "run_id": "bert_preprocessed_finetune"
+    },
+    {
+      "id": "roberta_raw",
+      "architecture": "RoBERTa",
+      "variant": "raw",
+      "enabled": true,
+      "format": "m5_roberta_delta",
+      "checkpoint": "artifacts/m5_roberta/best/roberta_raw.pt",
+      "base_encoder": "artifacts/m5_roberta/base_encoder",
+      "tokenizer_path": "artifacts/m5_roberta/tokenizer",
+      "max_length": 128,
+      "threshold": 0.5,
+      "run_id": "roberta_raw_finetune",
+      "epoch": 1
+    },
+    {
+      "id": "roberta_preprocessed",
+      "architecture": "RoBERTa",
+      "variant": "preprocessed",
+      "enabled": true,
+      "format": "m5_roberta_delta",
+      "checkpoint": "artifacts/m5_roberta/best/roberta_preprocessed.pt",
+      "base_encoder": "artifacts/m5_roberta/base_encoder",
+      "tokenizer_path": "artifacts/m5_roberta/tokenizer",
+      "max_length": 128,
+      "threshold": 0.5,
+      "run_id": "roberta_preprocessed_finetune",
+      "epoch": 2
+    }
+  ]
+}

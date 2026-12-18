@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+artifacts/*.pt
+artifacts/*.json
+artifacts/*.download
+artifacts/*_tokenizer/
+artifacts/m4_bert/
+artifacts/m5_roberta/
+artifact_hashes.txt
+report/

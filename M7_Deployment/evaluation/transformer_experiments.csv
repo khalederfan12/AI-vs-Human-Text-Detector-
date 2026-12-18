@@ -1,0 +1,25 @@
+model,variant,run_id,other,lr,dropout,val_score
+BERT,raw,bert_raw_baseline,"frozen, head=required",0.001,0.2,0.9714167357083678
+BERT,raw,bert_raw_lr_low,"frozen, head=required",0.0003,0.2,0.971830985915493
+BERT,raw,bert_raw_dropout_high,"frozen, head=required",0.001,0.4,0.9705882352941176
+BERT,raw,bert_raw_alt_head,"frozen, head=alternative",0.001,0.2,0.9720381110190556
+BERT,raw,bert_raw_frozen_control,"frozen_continued, head=required",0.0001,0.2,0.978251864125932
+BERT,raw,bert_raw_finetune,"fine_tuned, head=required",0.0001,0.2,0.9910936205468104
+BERT,preprocessed,bert_preprocessed_baseline,"frozen, head=required",0.001,0.2,0.942212096106048
+BERT,preprocessed,bert_preprocessed_lr_low,"frozen, head=required",0.0003,0.2,0.9417978458989228
+BERT,preprocessed,bert_preprocessed_dropout_high,"frozen, head=required",0.001,0.4,0.9393123446561724
+BERT,preprocessed,bert_preprocessed_alt_head,"frozen, head=alternative",0.001,0.2,0.9391052195526096
+BERT,preprocessed,bert_preprocessed_frozen_control,"frozen_continued, head=required",0.0001,0.2,0.9496685998343
+BERT,preprocessed,bert_preprocessed_finetune,"fine_tuned, head=required",0.0001,0.2,0.9691383595691798
+RoBERTa,raw,roberta_raw_baseline,"frozen, head=required",0.001,0.2,0.9923363711681856
+RoBERTa,raw,roberta_raw_lr_low,"frozen, head=required",0.0003,0.2,0.9933719966859984
+RoBERTa,raw,roberta_raw_dropout_high,"frozen, head=required",0.001,0.4,0.9931648715824358
+RoBERTa,raw,roberta_raw_alt_head,"frozen, head=alternative",0.001,0.2,0.9944076222038112
+RoBERTa,raw,roberta_raw_frozen_control,"frozen_continued, head=required",0.0001,0.2,0.9946147473073736
+RoBERTa,raw,roberta_raw_finetune,"fine_tuned, head=required",0.0001,0.2,0.9964788732394366
+RoBERTa,preprocessed,roberta_preprocessed_baseline,"frozen, head=required",0.001,0.2,0.9513256006628004
+RoBERTa,preprocessed,roberta_preprocessed_lr_low,"frozen, head=required",0.0003,0.2,0.9467688483844242
+RoBERTa,preprocessed,roberta_preprocessed_dropout_high,"frozen, head=required",0.001,0.4,0.9438690969345483
+RoBERTa,preprocessed,roberta_preprocessed_alt_head,"frozen, head=alternative",0.001,0.2,0.9527754763877382
+RoBERTa,preprocessed,roberta_preprocessed_frozen_control,"frozen_continued, head=required",0.0001,0.2,0.956089478044739
+RoBERTa,preprocessed,roberta_preprocessed_finetune,"fine_tuned, head=required",0.0001,0.2,0.9765948632974316

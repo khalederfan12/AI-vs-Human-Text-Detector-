@@ -1,0 +1,9 @@
+,false_positives (human->AI),false_negatives (AI->human)
+RNN-raw,189,326
+RNN-preprocessed,348,368
+LSTM-raw,777,167
+LSTM-preprocessed,425,66
+BERT-raw,48,33
+BERT-preprocessed,201,61
+RoBERTa-raw,36,10
+RoBERTa-preprocessed,101,118

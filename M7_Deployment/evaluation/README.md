@@ -1,0 +1,9 @@
+# Evaluation provenance
+
+- M6 supplied six unchanged metric rows (RNN, BERT, RoBERTa). Their reported test set contains 9,643 examples (4,865 human and 4,778 AI); AI is the positive class.
+- M6's LSTM comparison rows label the baseline but use the last lower_lr_more_dropout run's predictions, as detected in the M6 evaluation notebook. The original comparison is preserved separately for audit, not shown as the final results.
+- M7 reran both actual deployed baseline checkpoints, on the same M1 test rows (question IDs, labels and text identical to M3's prediction export). The preprocessed baseline matches M3's counts exactly. Raw produces 90.2105% accuracy and 90.7141% F1 on two separate CPU passes (sorted batch 128 and original-order batch 64); M3's historical raw baseline log reports 94.0060% and 94.2556%. The reason for this discrepancy is not established; M3 should confirm its raw checkpoint/log provenance. We report the actual deployed weights, not the historical score.
+- All confusion counts, scores, topic and length breakdowns for LSTM were replaced using those predictions. The supplied non-LSTM breakdowns and error examples are retained. Length bins use raw whitespace word-count terciles. All experiment logs are original historical reports; they must not be confused with the corrected comparison.
+- Times in comparison.csv are original team-reported batched evaluation milliseconds per sample, including M3 baseline times. They are not the M7 CPU rerun times and cannot establish a controlled speed ranking. M4/M5 used T4, batches 16/32 respectively; M5 used mixed precision.
+- Selected baseline LSTM training histories are not supplied: overwritten last-run histories must not be presented as baseline curves. Other original run figures remain available. No original source files were edited.
+- M3 measured the test set for every experiment, rather than only once after selection. No external-domain test or calibration was performed. 
